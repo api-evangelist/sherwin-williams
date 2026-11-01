@@ -1,4 +1,4 @@
-# Sherwin-Williams (sherwin-williams)
+# Sherwin-Williams
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,78 +64,143 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-APIs and developer resources for The Sherwin-Williams Company, a global Fortune 500 leader in the paint and coatings industry.
+The Sherwin-Williams Company is a global leader in the paint and coatings industry, offering products for consumers, contractors, industrial clients, and commercial builders. Sherwin-Williams provides B2B API and EDI integration capabilities for suppliers and trading partners to connect with their enterprise supply chain and retail operations.
 
-**URL:** [Visit APIs.json URL](https://raw.githubusercontent.com/api-evangelist/sherwin-williams/refs/heads/main/apis.yml)
+**Areas:** B2B · Construction · Fortune 500 · Paints · Retail · Supply Chain
 
-## Scope
+## Sherwin-Williams on APIs.io
 
-- **Type:** Contract
-- **Position:** Consumer
-- **Access:** 3rd-Party
+Everything profiled for Sherwin-Williams is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sherwin-williams/](https://apis.io/providers/sherwin-williams/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (2)
 
-- B2B, Construction, Fortune 500, Paints, Retail, Supply Chain
+- [Sherwin-Williams Supplier API](https://apis.io/apis/sherwin-williams/sherwin-williams-supplier-api/) — The Sherwin-Williams Supplier API enables B2B partners to integrate supply chain workflows, manage purchase orders, submit invoices, and exchange product…
+- [Sherwin-Williams EDI Integration](https://apis.io/apis/sherwin-williams/sherwin-williams-edi-integration/) — Sherwin-Williams EDI integration capabilities enable trading partners to exchange electronic data interchange (EDI) documents including purchase orders,…
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-03-01
-- **Modified:** 2026-05-02
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### JSON Schema (2)
 
-### Sherwin-Williams Supplier API
+The data models the API reads and writes.
 
-The Sherwin-Williams Supplier API enables B2B partners to integrate supply chain workflows, manage purchase orders, submit invoices, and exchange product and inventory data with Sherwin-Williams enterprise systems. The portal supports EDI and API-based integrations for suppliers and trading partners.
+- [Sherwin-Williams Paint Product](https://apis.io/schemas/sherwin-williams/sherwin-williams-product/)
+- [Sherwin-Williams Supplier](https://apis.io/schemas/sherwin-williams/sherwin-williams-supplier/)
 
-**Human URL:** [https://suppliers.sherwin-williams.com/](https://suppliers.sherwin-williams.com/)
+#### JSON Structure (1)
 
-#### Tags
+Data models expressed in JSON Structure.
 
-- B2B, Paint, Retail, Supply Chain
+- [Sherwin Williams Product Structure](https://apis.io/json-structure/sherwin-williams/sherwin-williams-product-structure/)
 
-#### Properties
+#### JSON-LD (1)
 
-- [Documentation](https://suppliers.sherwin-williams.com/)
-- [JSONSchema](json-schema/sherwin-williams-product-schema.json)
-- [JSONSchema](json-schema/sherwin-williams-supplier-schema.json)
-- [JSONLD](json-ld/sherwin-williams-context.jsonld)
-- [SpectralRules](rules/sherwin-williams-rules.yml)
-- [Vocabulary](vocabulary/sherwin-williams-vocabulary.yml)
+Linked-data contexts for the provider's vocabulary.
 
-### Sherwin-Williams EDI Integration
+- [Sherwin Williams Context](https://apis.io/jsonld/sherwin-williams/sherwin-williams-context/)
 
-Sherwin-Williams EDI integration capabilities enable trading partners to exchange electronic data interchange (EDI) documents including purchase orders, invoices, advance ship notices, and inventory feeds. Supported EDI formats include X12 and EDIFACT standards.
+#### Vocabulary (1)
 
-**Human URL:** [https://suppliers.sherwin-williams.com/](https://suppliers.sherwin-williams.com/)
+The provider's domain terms, defined.
 
-#### Tags
+- [Sherwin-Williams Vocabulary](https://apis.io/vocabularies/sherwin-williams/sherwin-williams-vocabulary/)
 
-- B2B, EDI, Integration, Supply Chain
+#### Examples (1)
 
-## Artifacts
+Example requests and responses.
 
-| Type | File |
-|---|---|
-| JSON Schema | [json-schema/sherwin-williams-product-schema.json](json-schema/sherwin-williams-product-schema.json) |
-| JSON Schema | [json-schema/sherwin-williams-supplier-schema.json](json-schema/sherwin-williams-supplier-schema.json) |
-| JSON Structure | [json-structure/sherwin-williams-product-structure.json](json-structure/sherwin-williams-product-structure.json) |
-| JSON-LD | [json-ld/sherwin-williams-context.jsonld](json-ld/sherwin-williams-context.jsonld) |
-| Examples | [examples/sherwin-williams-supplier-order-example.json](examples/sherwin-williams-supplier-order-example.json) |
-| Spectral Rules | [rules/sherwin-williams-rules.yml](rules/sherwin-williams-rules.yml) |
-| Vocabulary | [vocabulary/sherwin-williams-vocabulary.yml](vocabulary/sherwin-williams-vocabulary.yml) |
+- [Sherwin Williams Supplier Order Example](https://apis.io/examples/sherwin-williams/sherwin-williams-supplier-order-example/)
 
-## Common Properties
+#### Governance rules (2)
 
-- [Supplier Portal](https://suppliers.sherwin-williams.com/)
-- [Partner Program](https://www.sherwin-williams.com/home-builders/services/paint-technology-and-application)
-- [Terms of Service](https://www.sherwin-williams.com/legal/terms-of-use)
-- [Privacy Policy](https://www.sherwin-williams.com/legal/privacy-policy)
-- [GitHub Organization](https://github.com/sherwin-williams-co)
+Spectral rulesets for the provider's contracts.
+
+- [Sherwin-Williams — jsonschema rules](https://apis.io/rules/sherwin-williams/sherwin-williams-jsonschema-spectral-rules/)
+- [Sherwin-Williams API Rules](https://apis.io/rules/sherwin-williams/sherwin-williams-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sherwin Williams Domain Security](https://apis.io/security/sherwin-williams/sherwin-williams-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sherwin Williams Plans Pricing](https://apis.io/plans/sherwin-williams/sherwin-williams-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sherwin Williams Rate Limits](https://apis.io/rate-limits/sherwin-williams/sherwin-williams-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Sherwin Williams Finops](https://apis.io/finops/sherwin-williams/sherwin-williams-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.sherwin-williams.com)
+- [Terms of service](https://www.sherwin-williams.com/legal/terms-of-use)
+- [Privacy policy](https://www.sherwin-williams.com/legal/privacy-policy)
+- [GitHub](https://github.com/sherwin-williams-co)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 23.7** — emerging · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 22.7 |
+| Contract governance | 27.3 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 26.3 |
+
+**Agent readiness 0.6** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sherwin-williams/](https://apis.io/providers/sherwin-williams/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Sherwin-Williams: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sherwin-williams/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
